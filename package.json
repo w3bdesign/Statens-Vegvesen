@@ -28,7 +28,7 @@
     "animate.css": "^4.1.1",
     "bootstrap": "^5.3.9",
     "axios": "1.23.0",
-    "node-forge": "1.4.5",
+    "node-forge": "1.5.0",
     "prettier": "3.10.3",
     "sass": "^1.109.0",
     "typescript": "^7.1.2",
@@ -36,7 +36,7 @@
   },  
   "browserslist": "> 0.5%, last 3 versions, not dead",
   "resolutions": {
-    "node-forge": "1.4.5"
+    "node-forge": "1.5.0"
   },
   "dependencies": {}
 }
